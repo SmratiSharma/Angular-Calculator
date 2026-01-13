@@ -1,0 +1,16 @@
+.app-heading {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  background: linear-gradient(90deg, #f472b6, #c4b5fd);
+
+  background-clip: text;            /* standard */
+  -webkit-background-clip: text;    /* Chrome, Safari */
+
+  color: transparent;               /* standard */
+  -webkit-text-fill-color: transparent;
+}
